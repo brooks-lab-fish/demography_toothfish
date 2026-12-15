@@ -6,7 +6,7 @@ Run the scripts from the project root (open the .Rproj): every path is built
 from `ROOT <- "final_analyses"` at the top of each run script.
 
 ```
-final_analyses/
+demography_toothfish/
 ├── 00_plot_sampling.R           descriptive figures: Lexis diagram, effort, catch-at-age, Table 1
 ├── 01_run_simulation_study.R    simulation study (15 scenarios x 3 N x reps)
 ├── 02_run_real_application.R    real data: candidate set, selection, period model
